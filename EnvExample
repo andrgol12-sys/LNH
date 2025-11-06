@@ -1,0 +1,7 @@
+# Ollama Configuration
+OLLAMA_URL=http://localhost:11434
+OLLAMA_MODEL=gemma3:1b
+
+# API Configuration
+REACT_APP_API_URL=http://localhost:8001
+
